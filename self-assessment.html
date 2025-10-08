@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Self-Assessment - MedEase</title>
+    <link rel="stylesheet" href="styles1.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header {
+            background-color: #6a5acd;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            width: 100%;
+        }
+
+        .form-container {
+            background-color: white;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 80%;
+            max-width: 500px;
+        }
+
+        .form-container h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .form-container label {
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .form-container .options {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .form-container .options input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        .chart-container {
+            margin-top: 30px;
+            width: 80%;
+            max-width: 500px;
+            height: 400px;
+        }
+
+        .recommendation {
+            margin-top: 30px;
+            font-size: 18px;
+            color: #333;
+            text-align: center;
+        }
+
+        button {
+            background-color: #6a5acd;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #5a4eac;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>Self-Assessment</h1>
+        <p>Assess your mood, stress, anxiety, and energy levels to help track your mental health.</p>
+    </header>
+
+    <!-- Main Content Section -->
+    <main class="main-container">
+        <div class="form-container">
+            <h2>Rate Your Current Symptoms</h2>
+
+            <!-- PHQ-9 Questions for Depression -->
+            <h3>PHQ-9: Depression Assessment</h3>
+            <label for="phq1">Little interest or pleasure in doing things?</label>
+            <div class="options">
+                <label><input type="radio" name="phq1" value="0"> 0</label>
+                <label><input type="radio" name="phq1" value="1"> 1</label>
+                <label><input type="radio" name="phq1" value="2"> 2</label>
+                <label><input type="radio" name="phq1" value="3"> 3</label>
+            </div>
+
+            <label for="phq2">Feeling down, depressed, or hopeless?</label>
+            <div class="options">
+                <label><input type="radio" name="phq2" value="0"> 0</label>
+                <label><input type="radio" name="phq2" value="1"> 1</label>
+                <label><input type="radio" name="phq2" value="2"> 2</label>
+                <label><input type="radio" name="phq2" value="3"> 3</label>
+            </div>
+
+            <label for="phq3">Trouble falling or staying asleep, or sleeping too much?</label>
+            <div class="options">
+                <label><input type="radio" name="phq3" value="0"> 0</label>
+                <label><input type="radio" name="phq3" value="1"> 1</label>
+                <label><input type="radio" name="phq3" value="2"> 2</label>
+                <label><input type="radio" name="phq3" value="3"> 3</label>
+            </div>
+
+            <label for="phq4">Feeling tired or having little energy?</label>
+            <div class="options">
+                <label><input type="radio" name="phq4" value="0"> 0</label>
+                <label><input type="radio" name="phq4" value="1"> 1</label>
+                <label><input type="radio" name="phq4" value="2"> 2</label>
+                <label><input type="radio" name="phq4" value="3"> 3</label>
+            </div>
+
+            <label for="phq5">Poor appetite or overeating?</label>
+            <div class="options">
+                <label><input type="radio" name="phq5" value="0"> 0</label>
+                <label><input type="radio" name="phq5" value="1"> 1</label>
+                <label><input type="radio" name="phq5" value="2"> 2</label>
+                <label><input type="radio" name="phq5" value="3"> 3</label>
+            </div>
+
+            <label for="phq6">Feeling bad about yourself — or that you are a failure or have let yourself or your family down?</label>
+            <div class="options">
+                <label><input type="radio" name="phq6" value="0"> 0</label>
+                <label><input type="radio" name="phq6" value="1"> 1</label>
+                <label><input type="radio" name="phq6" value="2"> 2</label>
+                <label><input type="radio" name="phq6" value="3"> 3</label>
+            </div>
+
+            <label for="phq7">Trouble concentrating on things, such as reading the newspaper or watching television?</label>
+            <div class="options">
+                <label><input type="radio" name="phq7" value="0"> 0</label>
+                <label><input type="radio" name="phq7" value="1"> 1</label>
+                <label><input type="radio" name="phq7" value="2"> 2</label>
+                <label><input type="radio" name="phq7" value="3"> 3</label>
+            </div>
+
+            <label for="phq8">Moving or speaking so slowly that other people could have noticed? Or the opposite — being so fidgety or restless that you have been moving around a lot more than usual?</label>
+            <div class="options">
+                <label><input type="radio" name="phq8" value="0"> 0</label>
+                <label><input type="radio" name="phq8" value="1"> 1</label>
+                <label><input type="radio" name="phq8" value="2"> 2</label>
+                <label><input type="radio" name="phq8" value="3"> 3</label>
+            </div>
+
+            <label for="phq9">Thoughts that you would be better off dead, or of hurting yourself in some way?</label>
+            <div class="options">
+                <label><input type="radio" name="phq9" value="0"> 0</label>
+                <label><input type="radio" name="phq9" value="1"> 1</label>
+                <label><input type="radio" name="phq9" value="2"> 2</label>
+                <label><input type="radio" name="phq9" value="3"> 3</label>
+            </div>
+
+            <!-- GAD-7 Questions for Anxiety -->
+            <h3>GAD-7: Anxiety Assessment</h3>
+            <label for="gad1">Feeling nervous, anxious, or on edge?</label>
+            <div class="options">
+                <label><input type="radio" name="gad1" value="0"> 0</label>
+                <label><input type="radio" name="gad1" value="1"> 1</label>
+                <label><input type="radio" name="gad1" value="2"> 2</label>
+                <label><input type="radio" name="gad1" value="3"> 3</label>
+            </div>
+
+            <label for="gad2">Not being able to stop or control worrying?</label>
+            <div class="options">
+                <label><input type="radio" name="gad2" value="0"> 0</label>
+                <label><input type="radio" name="gad2" value="1"> 1</label>
+                <label><input type="radio" name="gad2" value="2"> 2</label>
+                <label><input type="radio" name="gad2" value="3"> 3</label>
+            </div>
+
+            <label for="gad3">Worrying too much about different things?</label>
+            <div class="options">
+                <label><input type="radio" name="gad3" value="0"> 0</label>
+                <label><input type="radio" name="gad3" value="1"> 1</label>
+                <label><input type="radio" name="gad3" value="2"> 2</label>
+                <label><input type="radio" name="gad3" value="3"> 3</label>
+            </div>
+
+            <label for="gad4">Trouble relaxing?</label>
+            <div class="options">
+                <label><input type="radio" name="gad4" value="0"> 0</label>
+                <label><input type="radio" name="gad4" value="1"> 1</label>
+                <label><input type="radio" name="gad4" value="2"> 2</label>
+                <label><input type="radio" name="gad4" value="3"> 3</label>
+            </div>
+
+            <label for="gad5">Being so restless that it's hard to sit still?</label>
+            <div class="options">
+                <label><input type="radio" name="gad5" value="0"> 0</label>
+                <label><input type="radio" name="gad5" value="1"> 1</label>
+                <label><input type="radio" name="gad5" value="2"> 2</label>
+                <label><input type="radio" name="gad5" value="3"> 3</label>
+            </div>
+
+            <label for="gad6">Becoming easily annoyed or irritable?</label>
+            <div class="options">
+                <label><input type="radio" name="gad6" value="0"> 0</label>
+                <label><input type="radio" name="gad6" value="1"> 1</label>
+                <label><input type="radio" name="gad6" value="2"> 2</label>
+                <label><input type="radio" name="gad6" value="3"> 3</label>
+            </div>
+
+            <label for="gad7">Feeling afraid, as if something awful might happen?</label>
+            <div class="options">
+                <label><input type="radio" name="gad7" value="0"> 0</label>
+                <label><input type="radio" name="gad7" value="1"> 1</label>
+                <label><input type="radio" name="gad7" value="2"> 2</label>
+                <label><input type="radio" name="gad7" value="3"> 3</label>
+            </div>
+
+            <br>
+
+            <!-- Submit Button -->
+            <button id="submit">Submit</button>
+        </div>
+
+        <div class="recommendation" id="recommendation"></div>
+    </main>
+
+    <script src="selfscript.js"></script>
+
+</body>
+</html>

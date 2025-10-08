@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedEase - Mental Health & Well-being</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header class="header">
+        <h1>Welcome to MedEase</h1>
+        <p>Your mental health and well-being platform</p>
+    </header>
+
+    <!-- Navbar Section -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="index1.html">Home</a></li>
+            <li><a href="self-assessment.html">Self Assessment</a></li>
+            <li><a href="relaxation-tools.html">Relaxation Tools</a></li>
+            <li><a href="meditation.html">Meditation Zone</a></li>
+            <li><a href="notifications.html">Notifications</a></li>
+            <li><a href="chatbot.html">AI Chatbot</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content Section -->
+    <main class="main-container">
+        <section class="intro">
+            <h2>Welcome, <span id="username"></span>!</h2> <!-- Display user name here -->
+            <p>Taking care of your mental health is important. Here, you'll find tools to help you manage stress, relax, and meditate.</p>
+            <p>Start by exploring the self-assessment tool, relaxation exercises, or guided meditation sessions.</p>
+        </section>
+
+        <!-- Quick Access to Core Features -->
+        <section class="features">
+            <div class="feature-card">
+                <h3>Self-Assessment</h3>
+                <p>Quickly assess your mood, stress, and energy levels.</p>
+                <a href="self-assessment.html">Take the Assessment</a>
+            </div>
+            <div class="feature-card">
+                <h3>Relaxation Tools</h3>
+                <p>Try breathing exercises and other simple relaxation activities.</p>
+                <a href="relaxation.html">Explore Tools</a>
+            </div>
+            <div class="feature-card">
+                <h3>Meditation Zone</h3>
+                <p>Choose from various guided meditation sessions to relax your mind.</p>
+                <a href="meditation.html">Start Meditation</a>
+            </div>
+            <div class="feature-card">
+                <h3>Notifications</h3>
+                <p>Stay updated with reminders, news, and other important information.</p>
+                <a href="notifications.html">View Notifications</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <p>© 2025 MedEase - All Rights Reserved</p>
+        <p><a href="privacy.html">Privacy Policy</a> | <a href="terms.html">Terms of Service</a></p>
+    </footer>
+
+    <script>
+        // Retrieve the username from localStorage and display it
+        const username = localStorage.getItem('username');
+        document.getElementById('username').textContent = username ? username : 'Guest';
+    </script>
+
+</body>
+</html>
